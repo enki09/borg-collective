@@ -1,0 +1,179 @@
+{
+  "schema_version": "0.1.0",
+  "project": "Firefly-1",
+  "as_of": "2026-12-22",
+  "phase": "archive_recovery_and_concept_review",
+  "status": "PROPOSED",
+  "maintainer": "enki09",
+  "purpose": "Humanity's first globally crowdsourced starship: public, nonexclusive human-AI engineering research toward a buildable uncrewed interstellar spacecraft.",
+  "decisions": [
+    {
+      "id": "D-001",
+      "status": "ACCEPTED",
+      "summary": "Real engineering blueprint, not fiction."
+    },
+    {
+      "id": "D-002",
+      "status": "ACCEPTED",
+      "summary": "Public worldwide crowdsourcing, participation by humans and diverse AI systems."
+    },
+    {
+      "id": "D-003",
+      "status": "ACCEPTED",
+      "summary": "Public persistent, provider-neutral project memory, traceable and reviewed."
+    },
+    {
+      "id": "D-004",
+      "status": "PROPOSED",
+      "summary": "Separate initial heliopause pathfinder from long-horizon star-to-star mission."
+    }
+  ],
+  "historical_design": {
+    "status": "PROPOSED",
+    "evidence": "S02–S07",
+    "not_validated": true,
+    "mission_lifetime_years": [
+      30,
+      50
+    ],
+    "heliopause_reference_au": 120,
+    "cruise_speed_km_s": {
+      "min": 60,
+      "nominal": 67,
+      "max": 80
+    },
+    "mass_kg": {
+      "early_target_upper": 50,
+      "stretch_target_upper": 20,
+      "dev04_baseline": 47,
+      "conflicting_retrospective": 650
+    },
+    "solar_sail_m2": [
+      25,
+      30
+    ],
+    "perihelion_au": 0.3,
+    "magnetic_loop_diameter_or_length_m": 1000,
+    "magnetic_loop_dimension_definition": "UNKNOWN",
+    "magsail_activation_range_au": [
+      3,
+      5
+    ],
+    "radioisotope_power_concept": {
+      "mass_kg": 32,
+      "power_w": 130,
+      "status": "UNVALIDATED"
+    },
+    "compute": {
+      "name": "Trinity Core",
+      "mass_kg": 4,
+      "power_nominal_w": 21,
+      "power_cap_w": 25,
+      "sleep_w": 5,
+      "proposed_redundant_processors": 3,
+      "storage_gb": 64,
+      "commander": "Grok-class analog",
+      "flight_engineer": "Echo-class analog",
+      "safety": "Independent deterministic arbiter; historical TMR voter proposal"
+    },
+    "communications": {
+      "nominal_range_au": [
+        100,
+        200
+      ],
+      "stretch_range_au": 300,
+      "dev05_target_mass_kg": 2,
+      "dev05_target_power_w": 30
+    }
+  },
+  "open_questions": [
+    {
+      "id": "Q-01",
+      "title": "Mission and science requirements",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-02",
+      "title": "Propulsion and thermal feasibility",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-03",
+      "title": "Mass, power and reliability closure",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-04",
+      "title": "Deep-space communications link budget",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-05",
+      "title": "Bounded autonomy and fault injection",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-06",
+      "title": "Cold-start memory and cross-agent review",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-07",
+      "title": "Recover authentic original logs",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    },
+    {
+      "id": "Q-08",
+      "title": "Public governance and safe research",
+      "status": "PROPOSED",
+      "evidence_required": "Independent review and reproducible analysis; see docs/mission-feasibility.md"
+    }
+  ],
+  "archive": {
+    "original_recovered": [
+      "DEV-04"
+    ],
+    "reconstructed": [
+      "DEV-01",
+      "DEV-02",
+      "DEV-03",
+      "persistent-memory post"
+    ],
+    "not_recovered": [
+      "original X links/text",
+      "full FSYNC exchange",
+      "DEV-05 (existence unconfirmed)"
+    ]
+  },
+  "authority": {
+    "canonical": "Maintainer-reviewed Git history and evidence",
+    "state_role": "Index, not automatic approval",
+    "statuses": [
+      "PROPOSED",
+      "TESTING",
+      "ACCEPTED",
+      "REJECTED",
+      "SUPERSEDED"
+    ]
+  },
+  "files": [
+    "README.md",
+    "FIREFLY1_CORE.md",
+    "FIREFLY1_STATE.json",
+    "FIREFLY1_LOG.md",
+    "docs/source-register.md",
+    "docs/historical-design.md",
+    "docs/mission-feasibility.md",
+    "docs/review-request.md",
+    "CONTRIBUTING.md",
+    "archive/DEV-04.md",
+    "LICENSE"
+  ]
+}
