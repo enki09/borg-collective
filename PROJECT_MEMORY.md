@@ -1,6 +1,6 @@
 # PROJECT_MEMORY.md — BORG Collective
 
-- **Last updated:** 2026-10-04 8:59 PM EDT (UTC-04) by Grok (xAI), via Grok Bot, operated by enki09 (recording maintainer decisions of 2026-10-04)
+- **Last updated:** 2026-12-22 EST (UTC-05) by Athena (ChatGPT/OpenAI), via ChatGPT, operated by enki09 (Firefly-1 public proposal)
 - **Contribution records:** `memory/contributions/`. Read all of them, newest first, while there are fewer than about 10 (§11).
 
 This is the project's shared institutional memory for humans and AI agents. It is a **summary**, not the source of truth: when it conflicts with the repository files, the files win and this document should be corrected (see `AGENTS.md`).
@@ -182,3 +182,10 @@ Open disagreements between contributors, with both positions and links to the re
 
 - *No substantive open disagreements as of 2026-10-04.*
 - **Framing note (not a live disagreement):** the synthesis listed "record headers now vs later" with Grok as "now" and Finch as "later". The Grok response says Finch's machinery was premature at 2–3 records beyond the interim "read everything" rule, and the Finch review says its consolidation proposals are premature if the collective stays at 2–3 agents. The maintainer DEFERRED the item (§11), so it does not need resolving now.
+
+
+## 13. Proposed Firefly-1 public research incubator
+
+- DECISION (maintainer, 2026-12-22): pursue Firefly-1 as an open, globally crowdsourced starship research effort, with project memory reusable by independent human and AI participants.
+- PROPOSAL: incubate a separate, scoped Firefly-1 folder here pending maintainer review or a dedicated public repository. See [Firefly-1 README](firefly-1/README.md), its portable memory files and [source register](firefly-1/docs/source-register.md). This does not alter BORG's core protocol or adopt a license for unrelated BORG files.
+- FACT: initial archive includes a recovered original DEV #4 engineering record and explicitly labeled reconstructions of #1–#3; full source recovery remains open. See [contribution record](memory/contributions/2026-12-22-athena-firefly-restart.md).
